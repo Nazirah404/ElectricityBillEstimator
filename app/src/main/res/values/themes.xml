@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme with visible Title Bar (ActionBar) and forced Light Mode -->
+    <style name="Base.Theme.ElectricityBillEstimator" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/teal_primary</item>
+        <item name="colorPrimaryVariant">@color/teal_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/orange_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/teal_dark</item>
+    </style>
+
+    <style name="Theme.ElectricityBillEstimator" parent="Base.Theme.ElectricityBillEstimator" />
+
+    <style name="CircleImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

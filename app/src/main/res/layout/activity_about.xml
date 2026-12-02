@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- about page showing student profile, GitHub URL, copyright, and user guide -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app"
+    android:fitsSystemWindows="true"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <!-- use circular shape for student profile picture -->
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/ivStudentPhoto"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/student_photo"
+            app:shapeAppearanceOverlay="@style/CircleImage"
+            android:contentDescription="Student Photo"
+            android:layout_marginBottom="12dp" />
+
+        <!-- card containing student details, clickable GitHub link, and copyright -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#E6FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Student Information"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/teal_dark"
+                android:layout_marginBottom="8dp" />
+
+            <!-- student name, ID, class, and course details -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Full Name: NURUL NAZIRAH BINTI ISMAIL
+                \nStudent ID: 2024447596
+                \nClass: CDCS2515A
+                \nCourse Code and Name: ICT602-Mobile Technology and Development"
+                android:textSize="14sp"
+                android:textColor="@color/black"
+                android:lineSpacingExtra="4dp" />
+
+            <!-- clickable github url -->
+            <TextView
+                android:id="@+id/tvGithubUrl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="https://github.com/Nazirah404/ElectricityBillEstimator"
+                android:textColor="#0D47A1"
+                android:textStyle="bold"
+                android:textSize="14sp" />
+
+            <!-- copyright statement -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="© 2026 NURUL NAZIRAH BINTI ISMAIL. All Rights Reserved."
+                android:textSize="12sp"
+                android:textColor="#555555" />
+        </LinearLayout>
+
+        <!-- card containing detailed step by step app instructions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#E6FFFFFF"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="How to Use This App"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/teal_dark"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Select the billing month from the dropdown list.
+                \n2. Enter electricity usage between 1 and 1000 kWh.
+                \n3. Choose your rebate percentage (0% to 5%).
+                \n4. Tap 'Calculate &amp; Save' to view charges immediately and save to the local database.
+                \n5. Tap 'Saved Bills' to view all monthly records, or tap any record to view full details, edit, or delete it."
+                android:textSize="14sp"
+                android:textColor="@color/black"
+                android:lineSpacingExtra="4dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- layout for viewing, editing, and deleting a specifi bill record-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app"
+    android:fitsSystemWindows="true"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Page title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bill Details &amp; Edit"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/teal_dark"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <!-- month label and spinner -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Month:"
+            android:textStyle="bold"
+            android:textColor="@color/teal_dark" />
+
+        <Spinner
+            android:id="@+id/spinnerDetailMonth"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="12dp"
+            android:background="@android:drawable/btn_dropdown" />
+
+        <!-- units used label and input -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Units Used (1 - 1000 kWh):"
+            android:textStyle="bold"
+            android:textColor="@color/teal_dark" />
+
+        <EditText
+            android:id="@+id/etDetailUnits"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:inputType="numberDecimal"
+            android:background="@android:drawable/edit_text"
+            android:padding="10dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- rebate percentage label and input -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rebate Percentage (0 - 5%):"
+            android:textStyle="bold"
+            android:textColor="@color/teal_dark" />
+
+        <EditText
+            android:id="@+id/etDetailRebate"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:inputType="numberDecimal"
+            android:background="@android:drawable/edit_text"
+            android:padding="10dp"
+            android:layout_marginBottom="14dp" />
+
+        <!-- card displaying calculated total charges and final cost -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#E6FFFFFF"
+            android:padding="14dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/tvDetailTotal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Total Charges: RM 0.00"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/tvDetailFinal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Final Cost After Rebate: RM 0.00"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/orange_accent" />
+        </LinearLayout>
+
+        <!-- Button 1: Unlock fields for editing -->
+        <Button
+            android:id="@+id/btnEdit"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Edit Record"
+            android:textStyle="bold"
+            android:backgroundTint="@color/orange_accent"
+            android:textColor="@color/white"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Button 2: Save edited values. It will remained hidden until edit button is clicked -->
+        <Button
+            android:id="@+id/btnUpdate"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Save Changes"
+            android:textStyle="bold"
+            android:backgroundTint="@color/teal_primary"
+            android:textColor="@color/white"
+            android:visibility="gone"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Button 3: Delete Record -->
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Delete Record"
+            android:textStyle="bold"
+            android:backgroundTint="#C62828"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+</ScrollView>
